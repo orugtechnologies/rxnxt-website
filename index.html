@@ -472,10 +472,10 @@
             <div class="text-xs font-medium text-[#1E40AF]">Direct Doctor Onboarding · www.rxnxt.in · app.rxnxt.in</div>
             <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 leading-tight">Claim Your 150 Free Prescriptions Clinic Pilot</h3>
             <p class="text-sm text-slate-600 leading-relaxed">
-              Submit your clinic details to provision your isolated Supabase Mumbai (ap-south-1) workspace, pre-load your specialty protocol templates, and connect directly with our Doctor Onboarding Team on WhatsApp (+91 83417 13613).
+              Submit your clinic details to provision your isolated Supabase Mumbai (ap-south-1) workspace, pre-load your specialty protocol templates, and contact our Doctor Onboarding Team directly at +91 83417 13613.
             </p>
             <div class="pt-4 border-t border-slate-200 text-xs text-slate-600 space-y-2">
-              <div><strong class="text-slate-900">WhatsApp Support:</strong> <a href="https://wa.me/918341713613" class="text-[#1E40AF] hover:underline font-mono-num">+91 83417 13613</a></div>
+              <div><strong class="text-slate-900">Contact Number:</strong> <a href="tel:+918341713613" class="text-[#1E40AF] hover:underline font-mono-num">+91 83417 13613</a> <span class="text-slate-500">(Call for details)</span></div>
               <div><strong class="text-slate-900">Email:</strong> <a href="mailto:contact@rxnxt.in" class="text-[#1E40AF] hover:underline">contact@rxnxt.in</a></div>
               <div><strong class="text-slate-900">Cloud Web App:</strong> <a href="https://app.rxnxt.in" target="_blank" class="text-[#1E40AF] hover:underline">https://app.rxnxt.in</a></div>
             </div>
@@ -510,19 +510,9 @@
                 </select>
               </div>
             </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label class="block text-xs font-semibold text-slate-700 mb-1.5">City *</label>
-                <input id="lead-city" type="text" required placeholder="Hyderabad / Bengaluru / Pune" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-300 rounded-lg focus:bg-white focus:outline-none focus:border-[#1E40AF]" />
-              </div>
-              <div>
-                <label class="block text-xs font-semibold text-slate-700 mb-1.5">Interested Setup</label>
-                <select id="lead-plan" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-300 rounded-lg focus:bg-white focus:outline-none focus:border-[#1E40AF]">
-                  <option value="Solo Practitioner — BYOD SaaS">Solo Practitioner (BYOD SaaS)</option>
-                  <option value="Dedicated Tablet Bundle — Plug & Play">Dedicated Tablet Bundle (Plug & Play)</option>
-                  <option value="Smart Polyclinic — Multi-Doctor">Smart Polyclinic (Multi-Doctor)</option>
-                </select>
-              </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-700 mb-1.5">City *</label>
+              <input id="lead-city" type="text" required placeholder="Hyderabad / Bengaluru / Pune" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-300 rounded-lg focus:bg-white focus:outline-none focus:border-[#1E40AF]" />
             </div>
             <button type="submit" class="w-full py-3.5 px-6 bg-[#1E40AF] hover:bg-blue-800 text-white text-sm font-semibold rounded-xl transition-colors shadow-sm">
               Claim My 150 Free Prescriptions on WhatsApp →
@@ -541,7 +531,7 @@
       </div>
       <div class="flex flex-wrap items-center gap-6 text-slate-600 font-medium">
         <a href="https://app.rxnxt.in" target="_blank" class="hover:text-slate-900">Portal (app.rxnxt.in)</a>
-        <a href="https://wa.me/918341713613" target="_blank" class="hover:text-slate-900">WhatsApp (+91 83417 13613)</a>
+        <a href="tel:+918341713613" class="hover:text-slate-900">Contact: +91 83417 13613</a>
         <a href="mailto:contact@rxnxt.in" class="hover:text-slate-900">contact@rxnxt.in</a>
       </div>
       <div class="text-slate-400 font-mono-num">© 2026 Orug Technologies. All rights reserved.</div>
@@ -779,7 +769,6 @@
     }
 
     function selectPlanAndScroll(plan) {
-      document.getElementById('lead-plan').value = plan;
       document.getElementById('lead-capture-form').scrollIntoView({ behavior: 'smooth' });
     }
 
@@ -790,9 +779,8 @@
       const clinic = document.getElementById('lead-clinic').value;
       const spec = document.getElementById('lead-specialty').value;
       const city = document.getElementById('lead-city').value;
-      const plan = document.getElementById('lead-plan').value;
 
-      const msg = `Hi RxNXT Team, I would like to claim my 150 Free Prescriptions Clinic Pilot.%0A%0A*Doctor:* ${encodeURIComponent(doc)}%0A*Specialty:* ${encodeURIComponent(spec)}%0A*Clinic:* ${encodeURIComponent(clinic)}%0A*City:* ${encodeURIComponent(city)}%0A*Phone:* ${encodeURIComponent(phone)}%0A*Setup:* ${encodeURIComponent(plan)}`;
+      const msg = `Hi RxNXT Team, I would like to claim my 150 Free Prescriptions Clinic Pilot.%0A%0A*Doctor:* ${encodeURIComponent(doc)}%0A*Specialty:* ${encodeURIComponent(spec)}%0A*Clinic:* ${encodeURIComponent(clinic)}%0A*City:* ${encodeURIComponent(city)}%0A*WhatsApp:* ${encodeURIComponent(phone)}`;
       window.open(`https://wa.me/918341713613?text=${msg}`, '_blank');
     }
 
