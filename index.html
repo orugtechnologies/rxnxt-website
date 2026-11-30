@@ -451,7 +451,7 @@
 
             <div class="pt-6 mt-6 border-t border-slate-800">
               <a href="#lead-capture-form" class="w-full py-3.5 px-5 bg-[#1E40AF] hover:bg-blue-700 text-white text-sm font-semibold rounded-xl transition-colors flex items-center justify-center gap-2 whitespace-nowrap shrink-0">
-                <span>Claim 150 Free Prescriptions</span>
+                <span>Connect with us</span>
                 <span>→</span>
               </a>
             </div>
@@ -467,9 +467,9 @@
         <div id="lead-capture-form" class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div class="lg:col-span-5 space-y-5">
             <div class="text-xs font-medium text-[#1E40AF]">Direct Doctor Onboarding · www.rxnxt.in</div>
-            <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 leading-tight">Claim Your 150 Free Prescriptions Clinic Pilot</h3>
+            <h3 class="text-2xl sm:text-3xl font-bold text-slate-900 leading-tight">Connect with us</h3>
             <p class="text-sm text-slate-600 leading-relaxed">
-              Submit your clinic details to provision your isolated Supabase Mumbai (ap-south-1) workspace, pre-load your specialty protocol templates, and contact our Doctor Onboarding Team directly at +91 83417 13613.
+              Submit your clinic details and our Doctor Onboarding Team directly connect you.
             </p>
             <div class="pt-4 border-t border-slate-200 text-xs text-slate-600 space-y-2">
               <div><strong class="text-slate-900">Contact Number:</strong> <a href="tel:+918341713613" class="text-[#1E40AF] hover:underline font-mono-num">+91 83417 13613</a> <span class="text-slate-500">(Call for details)</span></div>
@@ -511,7 +511,7 @@
               <input id="lead-city" type="text" required placeholder="Hyderabad / Bengaluru / Pune" class="w-full px-3.5 py-2.5 text-sm bg-slate-50 border border-slate-300 rounded-lg focus:bg-white focus:outline-none focus:border-[#1E40AF]" />
             </div>
             <button type="submit" class="w-full py-3.5 px-6 bg-[#1E40AF] hover:bg-blue-800 text-white text-sm font-semibold rounded-xl transition-colors shadow-sm">
-              Claim My 150 Free Prescriptions on WhatsApp →
+              Connect with us on WhatsApp →
             </button>
           </form>
         </div>
@@ -775,7 +775,7 @@
       const spec = document.getElementById('lead-specialty').value;
       const city = document.getElementById('lead-city').value;
 
-      const msg = `Hi RxNXT Team, I would like to claim my 150 Free Prescriptions Clinic Pilot.%0A%0A*Doctor:* ${encodeURIComponent(doc)}%0A*Specialty:* ${encodeURIComponent(spec)}%0A*Clinic:* ${encodeURIComponent(clinic)}%0A*City:* ${encodeURIComponent(city)}%0A*Contact Number:* ${encodeURIComponent(phone)}`;
+      const msg = `Hi RxNXT Team, I would like to connect with you.%0A%0A*Doctor:* ${encodeURIComponent(doc)}%0A*Specialty:* ${encodeURIComponent(spec)}%0A*Clinic:* ${encodeURIComponent(clinic)}%0A*City:* ${encodeURIComponent(city)}%0A*Contact Number:* ${encodeURIComponent(phone)}`;
       window.open(`https://wa.me/918341713613?text=${msg}`, '_blank');
     }
 
